@@ -1,3 +1,3 @@
 Welcome to the fpga-experiments wiki!
 
-Current :Ideas:
+Current [Ideas](https://github.com/varkenvarken/fpga-experiments/wiki/Ideas)
