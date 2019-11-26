@@ -1,0 +1,2 @@
+Make monitor and cpu modules truly share the uart with monitor taking precedence.
+So monitor will not wait for the hlt signal from the cpu but go ahead while eavedropping on rx to see if a \<brk\> / \<nul\> char is seen and then halt the cpu
